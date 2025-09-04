@@ -1,0 +1,29 @@
+{
+    "application": {
+        "name": "Windows Disk Imager",
+        "version": "1.0.0",
+        "description": "Full disk backup and restore tool using dd"
+    },
+    "backup": {
+        "default_block_size": "4M",
+        "compression": false,
+        "checksum_algorithm": "md5",
+        "auto_verify": true
+    },
+    "ui": {
+        "window_size": "800x600",
+        "theme": "default",
+        "log_max_lines": 1000
+    },
+    "safety": {
+        "require_confirmation": true,
+        "show_warnings": true,
+        "verify_checksums": true,
+        "max_concurrent_operations": 1
+    },
+    "bootable_media": {
+        "base_os": "ubuntu-22.04.3",
+        "auto_start": true,
+        "persistent_storage": false
+    }
+}
